@@ -111,8 +111,17 @@ npm run test:report
   ```
 
   npx tsc --noEmit
-
-  #Execution on local system and browser stack from local system
+# Browser stack setup for execution
+  ```bash
+  Create a BrowserStack account
+  Install the BrowserStack SDK in your existing project
+	Open the terminal at the project root.
+  execute: npm install --save-dev browserstack-node-sdk
+	verify :npm list browserstack-node-sdk
+  setup:npx setup --username "YOUR_USERNAME" --key "YOUR_ACCESS_KEY"
+  This setup generates a browserstack.yml configuration file in your project root.           
+  ```
+# Execution on local system and browser stack from local system 
   ```bash
 $env:EXECUTION_MODE="browserstack"         
 $env:TEST_ENV="qa"

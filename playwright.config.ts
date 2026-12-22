@@ -4,6 +4,7 @@ import { config } from "./src/config/config.js";
 
 // Worker count: environment variable > CI default > Playwright default
 const configuredWorkers = process.env.TEST_WORKERS;
+const executionMode = process.env.EXECUTION_MODE ?? 'local';
 
 if (
   configuredWorkers !== undefined &&

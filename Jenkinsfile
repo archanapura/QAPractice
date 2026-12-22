@@ -5,8 +5,10 @@ pipeline
         // Define any environment variables here if needed
         // TEST_ENV = 'qa'
         UI_BASE_URL_QA='https://www.qapractice.com/'
-        BROWSERSTACK_USERNAME= 'archanapura_2IujLg'
-        BROWSERSTACK_ACCESS_KEY='okv8QXoeqJzaE1QnSxtp'
+        // BROWSERSTACK_USERNAME= 'archanapura_2IujLg'
+        // BROWSERSTACK_ACCESS_KEY='okv8QXoeqJzaE1QnSxtp'
+         BROWSERSTACK_USERNAME= credentials('browserstack-username')
+        BROWSERSTACK_ACCESS_KEY= credentials('browserstack-access-key')
 
     }
     parameters {
